@@ -1,0 +1,177 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#4f63ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:420px;
+    background:#090c2b;
+    padding:25px;
+    border-radius:20px;
+}
+
+/* Header */
+
+.header{
+    border:2px solid #5a63b6;
+    border-radius:18px;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.header h1{
+    color:#fff;
+    font-size:36px;
+    margin-bottom:8px;
+}
+
+.header p{
+    color:#d2d2d2;
+    margin-bottom:15px;
+}
+
+.progress{
+    width:220px;
+    height:10px;
+    background:#2b3159;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    width:0%;
+    height:100%;
+    background:#00e5ff;
+    border-radius:20px;
+    transition:.4s;
+}
+
+.counter{
+    width:90px;
+    height:90px;
+    background:#8b90ff;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.counter span{
+    color:#fff;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Input */
+
+.input-box{
+    display:flex;
+    gap:10px;
+    margin-bottom:25px;
+}
+
+.input-box input{
+    flex:1;
+    padding:14px;
+    border:none;
+    outline:none;
+    background:#23274d;
+    color:#fff;
+    border-radius:12px;
+    font-size:16px;
+}
+
+.input-box input::placeholder{
+    color:#9fa3c4;
+}
+
+.input-box button{
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#8b90ff;
+    color:#fff;
+    cursor:pointer;
+    font-size:20px;
+    transition:.3s;
+}
+
+.input-box button:hover{
+    transform:scale(1.08);
+}
+
+/* Task List */
+
+#taskList{
+    list-style:none;
+}
+
+#taskList li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#23274d;
+    padding:15px;
+    border-radius:12px;
+    margin-bottom:18px;
+}
+
+.task-left{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.task-left span{
+    color:#fff;
+    font-size:17px;
+}
+
+.task-left input{
+    width:20px;
+    height:20px;
+    accent-color:#00e5ff;
+    cursor:pointer;
+}
+
+.completed{
+    text-decoration:line-through;
+    color:#a5a5a5 !important;
+}
+
+.icons{
+    display:flex;
+    gap:18px;
+}
+
+.icons i{
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.edit{
+    color:#8b90ff;
+}
+
+.delete{
+    color:#ff4b5c;
+}
+
+.icons i:hover{
+    transform:scale(1.2);
+}
