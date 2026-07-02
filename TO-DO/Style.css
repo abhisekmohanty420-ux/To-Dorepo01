@@ -20,8 +20,6 @@ body{
     border-radius:20px;
 }
 
-/* Header */
-
 .header{
     border:2px solid #5a63b6;
     border-radius:18px;
@@ -75,8 +73,6 @@ body{
     font-weight:bold;
 }
 
-/* Input */
-
 .input-box{
     display:flex;
     gap:10px;
@@ -114,7 +110,7 @@ body{
     transform:scale(1.08);
 }
 
-/* Task List */
+
 
 #taskList{
     list-style:none;

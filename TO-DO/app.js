@@ -1,14 +1,10 @@
 const taskInput = document.getElementById("taskInput");
 const addBtn = document.getElementById("addBtn");
 const taskList = document.getElementById("taskList");
-
 const progressBar = document.querySelector(".progress-bar");
 const count = document.getElementById("count");
-
 let totalTasks = 0;
 let completedTasks = 0;
-
-// Add Task
 addBtn.addEventListener("click", addTask);
 
 taskInput.addEventListener("keypress", function (e) {
@@ -48,7 +44,6 @@ function addTask() {
 
     taskInput.value = "";
 
-    // Checkbox
     const checkbox = li.querySelector(".check");
     const taskText = li.querySelector("span");
 
@@ -66,7 +61,6 @@ function addTask() {
 
     });
 
-    // Delete
     const deleteBtn = li.querySelector(".delete");
 
     deleteBtn.addEventListener("click", function () {
@@ -83,7 +77,6 @@ function addTask() {
 
     });
 
-    // Edit
     const editBtn = li.querySelector(".edit");
 
     editBtn.addEventListener("click", function () {
@@ -98,7 +91,6 @@ function addTask() {
 
 }
 
-// Update Progress
 function updateProgress() {
 
     count.innerText = `${completedTasks}/${totalTasks}`;
